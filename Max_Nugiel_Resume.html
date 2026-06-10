@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Max Nugiel Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Calibri', 'Arial', sans-serif;
+      font-size: 10.5pt;
+      color: #1a1a1a;
+      background: #fff;
+      padding: 0.55in 0.6in;
+      max-width: 8.5in;
+      margin: 0 auto;
+    }
+
+    /* ── HEADER ── */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 8px;
+    }
+    .header-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 4px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #d0d5dd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9pt;
+      color: #666;
+      text-align: center;
+    }
+    .header-photo img {
+      width: 100%;
+      height: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+    .header-text { flex: 1; }
+    .header-name {
+      font-size: 28pt;
+      font-weight: 800;
+      color: #1c2b4a;
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+    .header-title {
+      font-size: 11pt;
+      color: #3a3a3a;
+      font-style: italic;
+      margin-top: 2px;
+      margin-bottom: 4px;
+    }
+    .header-contact {
+      font-size: 9.5pt;
+      color: #3a3a3a;
+    }
+    .header-divider {
+      border: none;
+      border-top: 2.5px solid #2a5caa;
+      margin: 8px 0 6px 0;
+    }
+
+    /* ── SUMMARY ── */
+    .summary {
+      font-style: italic;
+      font-size: 10pt;
+      margin-bottom: 8px;
+      color: #1a1a1a;
+      line-height: 1.45;
+    }
+
+    /* ── SECTION HEADERS ── */
+    .section-header {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #2a5caa;
+      text-transform: uppercase;
+      border-bottom: 1px solid #2a5caa;
+      padding-bottom: 1px;
+      margin-top: 10px;
+      margin-bottom: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ── SKILLS ── */
+    .skills-block { margin-bottom: 4px; font-size: 10pt; line-height: 1.5; }
+    .skill-label { font-weight: 700; color: #2a5caa; }
+
+    /* ── JOBS ── */
+    .job { margin-bottom: 6px; }
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .job-title-co {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #1c2b4a;
+    }
+    .job-title-co .company {
+      font-weight: 400;
+      font-style: italic;
+      color: #3a3a3a;
+    }
+    .job-dates {
+      font-size: 10pt;
+      color: #3a3a3a;
+      white-space: nowrap;
+      margin-left: 12px;
+    }
+    .job ul {
+      padding-left: 16px;
+      margin-top: 2px;
+    }
+    .job ul li {
+      font-size: 10pt;
+      line-height: 1.45;
+      margin-bottom: 2px;
+    }
+
+    /* ── EDUCATION ── */
+    .edu-block { font-size: 10pt; }
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .edu-degree { font-weight: 700; color: #1c2b4a; }
+    .edu-school { font-weight: 400; font-style: italic; color: #3a3a3a; }
+    .edu-year { color: #3a3a3a; white-space: nowrap; margin-left: 12px; }
+    .edu-intl { font-style: italic; color: #3a3a3a; margin-top: 1px; }
+
+    @media print {
+      body { padding: 0.45in 0.5in; }
+      @page { size: letter; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       HEADER — preserved exactly as original
+       ════════════════════════════════════════ -->
+  <div class="header">
+    <div class="header-photo">
+      <!-- Replace the src below with your photo file path, e.g. src="photo.jpg" -->
+      <img src="photo.jpg" alt="Max Nugiel"
+           onerror="this.parentElement.innerHTML='[photo]'">
+    </div>
+    <div class="header-text">
+      <div class="header-name">MAX NUGIEL</div>
+      <div class="header-title">Deputy Director, Budget | MBTA</div>
+      <div class="header-contact">
+        15 Middlesex Ave, Swampscott MA &nbsp;·&nbsp; (215) 764-7893 &nbsp;·&nbsp;
+        maxdnugiel@gmail.com &nbsp;·&nbsp; linkedin.com/in/max-nugiel-377092135
+      </div>
+    </div>
+  </div>
+  <hr class="header-divider">
+
+  <!-- ════════════════════════════════════
+       UPDATED CONTENT STARTS HERE
+       ════════════════════════════════════ -->
+
+  <p class="summary">
+    FP&amp;A leader with 10+ years driving budget management, labor analytics, and financial modeling across public transit, consulting, and
+    healthcare. Advanced Excel, Python &amp; Tableau practitioner. Proven executive communicator, team manager, and public-sector finance strategist.
+  </p>
+
+  <!-- TECHNICAL SKILLS -->
+  <div class="section-header">Technical Skills &amp; Competencies</div>
+  <div class="skills-block">
+    <span class="skill-label">Analytics:</span> Excel (Power Query, dynamic arrays, complex modeling) | Python (pandas, NumPy, automation) | Tableau
+  </div>
+  <div class="skills-block">
+    <span class="skill-label">AI Tools:</span> Claude for Excel | GitHub Copilot | AI-assisted workflow automation | Prompt engineering for financial analysis
+  </div>
+  <div class="skills-block">
+    <span class="skill-label">Finance:</span> FP&amp;A | Budget Planning &amp; Forecasting | Labor Analytics | Variance Analysis | Financial Modeling | AP/AR
+  </div>
+  <div class="skills-block">
+    <span class="skill-label">Leadership:</span> Executive Presentations | Team Management | Stakeholder Engagement | Process Improvement
+  </div>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <div class="section-header">Professional Experience</div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Deputy Director, Budget <span class="company">| MBTA — Boston, MA</span></span>
+      <span class="job-dates">Jan 2024 – Present</span>
+    </div>
+    <ul>
+      <li>Lead FP&amp;A for one of the nation's largest transit agencies — multi-year capital/operating budget development, monthly variance reporting, and forecasting presented to executive leadership and the Board of Directors.</li>
+      <li>Supervise and mentor a team of senior analysts, managing workload distribution, professional development, and performance reviews; direct team in building Python- and Excel-driven labor/headcount models, consolidating reporting cycles ~30% across 8 divisions.</li>
+      <li>Introduced GitHub Copilot and Claude for Excel to the analyst team, enabling faster development of in-house financial models, automating recurring reporting tasks, and cutting turnaround time on ad hoc analysis.</li>
+      <li>Champion Tableau dashboard deployment and Python automation of recurring reporting workflows for real-time agency-wide budget monitoring.</li>
+      <li>Serve on the Governor's MA Transportation Funding Task Force, advising on statewide revenue modeling and finance policy.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Senior Budget &amp; Labor Analyst <span class="company">| MBTA — Boston, MA</span></span>
+      <span class="job-dates">Feb 2023 – Jan 2024</span>
+    </div>
+    <ul>
+      <li>Developed annual labor cost model integrating union contract terms, headcount projections, and OT assumptions into a dynamic Excel/Python framework used in collective bargaining and budget submissions.</li>
+      <li>Managed variance analysis on $2B+ operating budgets; delivered monthly findings to Deputy Directors and C-suite; mentored junior analysts on modeling best practices, executive communication, and effective use of AI tools to accelerate analysis workflows.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Budget &amp; Labor Analyst <span class="company">| MBTA — Boston, MA</span></span>
+      <span class="job-dates">Oct 2022 – Feb 2023</span>
+    </div>
+    <ul>
+      <li>Built Excel/Python labor expenditure models tracking FTEs and benefit costs across all departments — core data layer for the agency's annual budget cycle.</li>
+      <li>Produced monthly KPI dashboards and management reports enabling proactive identification of spending trends and alignment with approved financial plans.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Financial Operations Administrator <span class="company">| The Brattle Group — Boston, MA</span></span>
+      <span class="job-dates">Aug 2021 – Sep 2022</span>
+    </div>
+    <ul>
+      <li>Oversaw AP, expense reporting, and vendor management for a top economic consulting firm; supported FP&amp;A with budget-to-actual reconciliation and ad hoc financial analysis.</li>
+      <li>Redesigned AP workflows via Excel automation, cutting invoice processing time 25% through cross-functional coordination with project management and legal teams; built a consultant utilization model in Excel to track billable hours against capacity, giving leadership real-time visibility into revenue-generating activity across the firm.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Accounts Payable <span class="company">| Senior Living Residences — Braintree, MA</span></span>
+      <span class="job-dates">Jul 2020 – Aug 2021</span>
+    </div>
+    <ul>
+      <li>Managed full-cycle AP across multiple facilities; built Excel reconciliation tools that shortened month-end close and supported audit preparation with facility controllers.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Accounts Payable Specialist <span class="company">| LEGACY Global Sports — Greater Boston, MA</span></span>
+      <span class="job-dates">Feb 2020 – Jun 2020</span>
+    </div>
+    <ul>
+      <li>Processed high-volume invoices and travel expense reports for international programs; collaborated with directors on event-level expenditure forecasting vs. approved budgets.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Automation Control Analyst <span class="company">| Radwell International — Willingboro, NJ</span></span>
+      <span class="job-dates">Jan 2019 – May 2019</span>
+    </div>
+    <ul>
+      <li>Built Excel SKU-level margin models flagging cost anomalies in pricing/procurement data, improving purchasing efficiency and vendor negotiations.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Accounts Payable Analyst <span class="company">| Icahn Automotive — Greater Philadelphia, PA</span></span>
+      <span class="job-dates">Jul 2017 – Oct 2018</span>
+    </div>
+    <ul>
+      <li>Managed high-volume AP for a national automotive chain; performed three-way invoice matching, GL coding reviews, and monthly accruals across a multi-location environment.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Fund Accountant <span class="company">| Brown Brothers Harriman — Greater Boston, MA</span></span>
+      <span class="job-dates">Oct 2015 – Feb 2016</span>
+    </div>
+    <ul>
+      <li>Performed daily NAV calculations and portfolio reconciliation for institutional investment funds; prepared financial statements and regulatory reporting packages.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <span class="job-title-co">Legal Assistant <span class="company">| Federal Public Defender — Greater Burlington, VT</span></span>
+      <span class="job-dates">Jan 2014 – Dec 2014</span>
+    </div>
+    <ul>
+      <li>Supported federal defense attorneys with case management, research, and client communications in a high-confidentiality legal environment.</li>
+    </ul>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section-header">Education</div>
+  <div class="edu-block">
+    <div class="edu-row">
+      <span><span class="edu-degree">B.S. Economics &amp; Political Science</span> <span class="edu-school">| University of Vermont</span></span>
+      <span class="edu-year">2010 – 2014</span>
+    </div>
+    <div class="edu-intl">International Business Studies — Qingdao University, China (2013)</div>
+  </div>
+
+</body>
+</html>
